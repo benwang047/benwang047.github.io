@@ -11,7 +11,7 @@ This graduation research asks how one standardized actuator module, paired with 
 
 ## Hardware design
 
-The early actuator module was roughly 110 × 110 × 110 mm and 500–600 g. Through packaging and interface redesign, I reduced it to approximately 68 × 68 × 72 mm and 290 g.
+The early actuator module was roughly 110 × 110 × 110 mm and 500–600 g. After redesigning the packaging and interfaces, I brought the module body down to 72 × 72 × 65 mm, excluding the male and female couplers. The redesigned module weighs 290 g, including the battery, as measured on the physical hardware.
 
 I designed tool-free magnetic couplers and built prototypes for axial and off-axis load testing. Those tests helped establish practical mechanical limits for the configuration search.
 
